@@ -1,1 +1,1 @@
-Welcome to the Neuronic-Bomberman wiki!
+Nothing to see here. You can go outside and play now.
